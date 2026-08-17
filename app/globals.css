@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #FFFFFF;
+  --foreground: #1A1A1A;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Elegant Headings */
+h1, h2, h3, h4, h5, h6, .font-serif {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+/* Indian Ethnic Motif Border Patterns & Styles */
+.ethnic-border-top {
+  border-top: 3px double #D4A017;
+}
+
+.ethnic-border-bottom {
+  border-bottom: 3px double #D4A017;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #D4A017 0%, #F5D77F 50%, #B3840E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.maroon-gradient-bg {
+  background: linear-gradient(135deg, #8B1A1A 0%, #6A1313 100%);
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #D4A017 0%, #E8B938 100%);
+}
+
+.cream-card {
+  background-color: #FDF6EC;
+  border: 1px solid rgba(212, 160, 23, 0.2);
+}
+
+/* Subtle Paisley/Mandala Background Pattern */
+.bg-ethnic-pattern {
+  background-color: #FDF6EC;
+  background-image: radial-gradient(#D4A017 0.75px, transparent 0.75px), radial-gradient(#8B1A1A 0.75px, #FDF6EC 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+  background-opacity: 0.05;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FDF6EC;
+}
+::-webkit-scrollbar-thumb {
+  background: #8B1A1A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4A017;
+}
